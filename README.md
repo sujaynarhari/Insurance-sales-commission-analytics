@@ -1,2 +1,2 @@
 # Insurance-sales-commission-analytics
-End-to-end Insurance Sales &amp; Commission Analytics project using MySQL and Power BI
+Insurance Sales & Commission Analytics Dashboard using SQL, Power BI and DAX
